@@ -1,4 +1,4 @@
- This wiki contains information and documentation for developers who want to use the NSFW Classifier API in their applications.
+This developer wiki provides information on how to use our NSFW classifier API, which includes the capability to identify nudity in game characters and avatars as well.
 
 ## Overview
 The NSFW Classifier API is a machine learning-based API that can classify images as either "safe for work" or "not safe for work". The API takes an image as input and returns a binary classification label indicating whether the image is safe or not safe for work.
