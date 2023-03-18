@@ -9,27 +9,27 @@ To use the NSFW Classifier API in your application, you can send a POST request 
 Here's an example Python script that demonstrates how to use the NSFW Classifier API:
 
 ### python
-Copy code
-`import base64
-import json
 
-import requests
+`import base64`
+`import json`
 
-with open("test_images/test1.jpg", "rb") as image_file:
-    encoded_image = base64.b64encode(image_file.read()).decode('utf-8')
+`import requests`
 
-url = 'https://modelpubsub.com/api-v1.0/SafeUnsafeImageWithTags'
-data = {
-    'api_key': 'TESTER_API_KEY',
-    'base64_image': encoded_image
-}
-try:
-    response = [requests.post](http://requests.post/)(url, data=json.dumps(data))
-except requests.exceptions.ConnectionError as _:
-    response = None
+`with open("test_images/test1.jpg", "rb") as image_file:`
+    `encoded_image = base64.b64encode(image_file.read()).decode('utf-8')`
 
-if response is not None:
-    print(response.content)`
+`url = 'https://modelpubsub.com/api-v1.0/SafeUnsafeImageWithTags'`
+`data = {`
+    `'api_key': 'TESTER_API_KEY',`
+    `'base64_image': encoded_image`
+`}`
+`try:`
+    `response = [requests.post](http://requests.post/)(url, data=json.dumps(data))`
+`except requests.exceptions.ConnectionError as _:`
+    `response = None`
+
+`if response is not None:`
+    `print(response.content)`
 
 
 Payload
