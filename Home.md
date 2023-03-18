@@ -1,3 +1,5 @@
+
+***
 This developer wiki provides information on how to use our NSFW classifier API, which includes the capability to identify nudity in game characters and avatars as well.
 
 ## Overview
@@ -10,26 +12,28 @@ Here's an example Python script that demonstrates how to use the NSFW Classifier
 
 ### python
 
-`import base64`
-`import json`
+```
+import base64
+import json
 
-`import requests`
+import requests
 
-`with open("test_images/test1.jpg", "rb") as image_file:`
-    `encoded_image = base64.b64encode(image_file.read()).decode('utf-8')`
+with open("test_images/test1.jpg", "rb") as image_file:
+    encoded_image = base64.b64encode(image_file.read()).decode('utf-8')
 
-`url = 'https://modelpubsub.com/api-v1.0/SafeUnsafeImageWithTags'`
-`data = {`
-    `'api_key': 'TESTER_API_KEY',`
-    `'base64_image': encoded_image`
-`}`
-`try:`
-    `response = [requests.post](http://requests.post/)(url, data=json.dumps(data))`
-`except requests.exceptions.ConnectionError as _:`
-    `response = None`
+url = 'https://modelpubsub.com/api-v1.0/SafeUnsafeImageWithTags'
+data = {
+    'api_key': 'TESTER_API_KEY',
+    'base64_image': encoded_image
+}
+try:
+    response = [requests.post](http://requests.post/)(url, data=json.dumps(data), verify=False)
+except requests.exceptions.ConnectionError as _:
+    response = None
 
-`if response is not None:`
-    `print(response.content)`
+if response is not None:
+    print(response.content)
+```
 
 
 Payload
