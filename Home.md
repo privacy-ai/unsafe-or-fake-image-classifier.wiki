@@ -113,7 +113,7 @@ if response is not None:
 
 ### Payload
 
-The payload for the NSFW Classifier API should be a base64 encoded the image data. example:
+The payload for the NSFW Classifier API should be a base64 encoded image data. example:
 ```
 {
     'api_key': 'TESTER_API_KEY',
