@@ -102,7 +102,7 @@ data = {
     'base64_image': encoded_image
 }
 try:
-    response = [requests.post](http://requests.post/)(url, data=json.dumps(data), verify=False)
+    response = [requests.post](http://requests.post/)(url, data=json.dumps(data))
 except requests.exceptions.ConnectionError as _:
     response = None
 
