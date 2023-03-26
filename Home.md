@@ -93,16 +93,17 @@ import json
 
 import requests
 
-image_url = "https://e7.pngegg.com/pngimages/856/913/png-clipart-female-character-illustration-character-youtube-animated-film-infant-youtube-child-black-hair-thumbnail.png"# with open("/Users/neetupathak/Downloads/ny0eiih6kbm91.webp", "rb") as image_file:
+image_url = "https://e7.pngegg.com/pngimages/856/913/png-clipart-female-character-illustration-character-youtube-animated-film-infant-youtube-child-black-hair-thumbnail.png"
 
+encoded_image = base64.b64encode(requests.get(image_url).content).decode('utf-8')
 
 url = 'https://modelpubsub.com/api-v1.0/SafeUnsafeImageWithTags'
 data = {
-    'api_key': 'TESTER_API_KEY',
+    'api_key': 'test_image_github',
     'base64_image': encoded_image
 }
 try:
-    response = [requests.post](http://requests.post/)(url, data=json.dumps(data))
+    response = requests.request("POST", url, data=json.dumps(data))
 except requests.exceptions.ConnectionError as _:
     response = None
 
@@ -116,7 +117,7 @@ if response is not None:
 The payload for the NSFW Classifier API should be a base64 encoded image data. example:
 ```
 {
-    'api_key': 'test_skymel_image',
+    'api_key': 'test_image_github',
     'base64_image': encoded_image
 }
 ```
