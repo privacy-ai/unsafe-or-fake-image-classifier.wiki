@@ -116,7 +116,7 @@ if response is not None:
 The payload for the NSFW Classifier API should be a base64 encoded image data. example:
 ```
 {
-    'api_key': 'TESTER_API_KEY',
+    'api_key': 'test_skymel_image',
     'base64_image': encoded_image
 }
 ```
