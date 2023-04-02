@@ -81,8 +81,8 @@ Welcome to the Generative AI and Artificial Image Detector API documentation. Ou
 
 
 ## Usage
-To use the NSFW Classifier API in your application, you can send a POST request to the API endpoint with the base64 encoded image data as the payload. The API will return a JSON response with the classification label.
-Here's an example Python script that demonstrates how to use the NSFW Classifier API:
+To use the Classifier API in your application, you can send a POST request to the API endpoint with the base64 encoded image data as the payload. The API will return a JSON response with the classification label.
+Here's an example Python script that demonstrates how to use the Classifier API:
 
 ### python
 
@@ -116,7 +116,7 @@ if response is not None:
 The payload for the  Classifier API should be a base64 encoded image data. example:
 ```
 {
-    'api_key': 'test_image_github',
+    'api_key': 'test_fake_image_github',
     'base64_image': encoded_image
 }
 ```
