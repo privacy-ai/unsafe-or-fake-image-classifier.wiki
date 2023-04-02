@@ -134,6 +134,6 @@ The Classifier API requires authentication using an API key. To obtain an API ke
 
 The image classifier produces a probability score for each label it has been trained to detect as its output. 
 
-** Note: This is still in beta face, if you are unhappy with the performance kindly send us feedback at contactus@skymel.com**
+**Note: This is still in beta face, if you are unhappy with the performance kindly send us feedback at contactus@skymel.com**
 
 We hope this developer wiki helps you integrate the Classifier API into your application. Thank you for choosing our API!
