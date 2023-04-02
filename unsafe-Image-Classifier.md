@@ -5,6 +5,9 @@ This developer wiki provides information on how to use our NSFW classifier API, 
 ## Overview
 The NSFW Classifier API is a machine learning-based API that can classify images as either "safe for work" or "not safe for work". The API takes an image as input and returns a binary classification label indicating whether the image is safe or not safe for work.
 
+## Making Sense of Model Outputs
+Each label in the model is assigned a confidence score between 0 and 1, where a higher score signifies a greater probability. For instance, if the "unsafe" label has a confidence score of 0.60, the model is 60% certain that the image is unsafe.
+
 ## Examples
 
 ### Image Anime
