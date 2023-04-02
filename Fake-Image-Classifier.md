@@ -1,6 +1,6 @@
 
 ***
-This developer wiki provides information on how to use our artificial Image classifier API, which includes the capability to identify generative ai images as well.
+Our API identifies artificial or generative AI images, providing accurate detection to combat fake and misleading visuals. Using advanced algorithms, it analyzes and identifies unique patterns to offer an added layer of protection and verification for social media platforms, news organizations, and content creators.
 
 ## Overview
 Welcome to the Generative AI and Artificial Image Detector API documentation. Our API is designed to help developers detect generative AI or artificial images with high accuracy.
