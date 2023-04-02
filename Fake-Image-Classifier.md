@@ -98,7 +98,7 @@ encoded_image = base64.b64encode(requests.get(image_url).content).decode('utf-8'
 
 url = 'https://modelpubsub.com/api-v1.0/SafeUnsafeImageWithTags'
 data = {
-    'api_key': 'test_image_github',
+    'api_key': 'test_fake_image_github',
     'base64_image': encoded_image
 }
 try:
@@ -113,7 +113,7 @@ if response is not None:
 
 ### Payload
 
-The payload for the NSFW Classifier API should be a base64 encoded image data. example:
+The payload for the  Classifier API should be a base64 encoded image data. example:
 ```
 {
     'api_key': 'test_image_github',
@@ -123,16 +123,16 @@ The payload for the NSFW Classifier API should be a base64 encoded image data. e
 
 
 ### Response
-The response from the NSFW Classifier API is a JSON object with the following fields:
+The response from the  Classifier API is a JSON object with the following fields:
 
 **label: **A binary classification label indicating whether the image is safe or not safe for work. Possible values are 0 for safe and 1 for not safe.
 **score:** A confidence score for the classification, ranging from 0 to 1. Higher scores indicate greater confidence in the classification.
 Authentication
-The NSFW Classifier API requires authentication using an API key. To obtain an API key, please contact our support team at [**contactus@skymel.com**](mailto:contactus@skymel.com).
+The Classifier API requires authentication using an API key. To obtain an API key, please contact our support team at [**contactus@skymel.com**](mailto:contactus@skymel.com).
 
 ## Available Labels:
 
-The NSFW image classifier produces a probability score for each label it has been trained to detect as its output. In our image classifier, the probability scores are provided for the following labels.
+The image classifier produces a probability score for each label it has been trained to detect as its output. In our image classifier, the probability scores are provided for the following labels.
 
 * 'safe',
 * 'unsafe',
@@ -285,4 +285,4 @@ The NSFW image classifier produces a probability score for each label it has bee
 * 'weapons_guns',
 
 
-We hope this developer wiki helps you integrate the NSFW Classifier API into your application. Thank you for choosing our API!
+We hope this developer wiki helps you integrate the Classifier API into your application. Thank you for choosing our API!
