@@ -125,7 +125,8 @@ The payload for the  Classifier API should be a base64 encoded image data. examp
 ### Response
 The response from the  Classifier API is a JSON object with the following fields:
 
-**label: **A binary classification label indicating whether the image is safe or not safe for work. Possible values are 0 for safe and 1 for not safe.
+**label:** A binary classification label indicating whether the image is artificial or not. Possible values are 0 for real and 1 for artificial.
+
 **score:** A confidence score for the classification, ranging from 0 to 1. Higher scores indicate greater confidence in the classification.
 Authentication
 The Classifier API requires authentication using an API key. To obtain an API key, please contact our support team at [**contactus@skymel.com**](mailto:contactus@skymel.com).
