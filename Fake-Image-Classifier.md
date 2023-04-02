@@ -8,7 +8,7 @@ Welcome to the Generative AI and Artificial Image Detector API documentation. Ou
 **We're developing a much more powerful version of our fake image classifier, as the accuracy on the latest mid-journey images is currently low. Our newer version will be able to detect them with improved accuracy. To gain early access, please contact us at [contactus@skymel.com](mailto:contactus@skymel.com) and request to be added to the private preview list for our V2.**
 
 ## Making Sense of Model Outputs
-Each label in the model is assigned a confidence score between 0 and 1, where a higher score signifies a greater probability. For instance, if the "artificial-image" label has a confidence score of 0.60, the model is 60% certain that the image is artificial.
+Each label in the model is assigned a confidence score between 0 and 1, where a higher score signifies a greater probability. Generally, any score above 0.5 is considered a positive.
 
 ## Examples
 
